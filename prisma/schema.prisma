@@ -1,0 +1,393 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id                  String               @id @default(cuid())
+  name                String
+  email               String               @unique
+  phoneNumber         String?
+  profileImage        String?
+  password            String?              @default("$2b$12$GTdBGyjuciGhEQ0rZZcyE.WnzAHCn1nD7O6Uv0NSa4KG7hEMX7k0W")
+  role                UserRole             @default(USER)
+  status              UserStatus           @default(ACTIVE)
+  createdAt           DateTime             @default(now())
+  updatedAt           DateTime             @updatedAt
+  expiresAt           DateTime?
+  isEmailVerified     Boolean              @default(false)
+  otp                 Int?
+  city                String?
+  fullAddress         String?
+  postalCode          String?
+  state               String?
+  street              String?
+  houseNumber         String?
+  payments            Payment[]
+  resourceEnrollments ResourceEnrollment[]
+  resoursePayments    ResoursePayment[]
+  reviews             Review[]
+  enrollments         Enrollment[]
+  progress            Progress[]
+  couponUsages        CouponUsage[]
+
+  @@map("Users")
+}
+
+model Course {
+  id           String         @id @default(uuid())
+  title        String
+  subtitle     String
+  price        Float
+  courseType   CourseType
+  level        SkillLevel
+  duration     Int
+  language     String
+  classes      String
+  description  String
+  demoVideo    String
+  thumnail     String
+  status       CourseStatus   @default(ONGOING)
+  createdAt    DateTime       @default(now())
+  updatedAt    DateTime       @updatedAt
+  releaseDate  DateTime?
+  discount     Float          @default(0)
+  payments     Payment[]
+  reviews      Review[]
+  enrollments  Enrollment[]
+  learningData LearningData[]
+  modules      Module[]
+ 
+}
+
+model Module {
+  id        String   @id @default(uuid())
+  title     String
+  order     Int
+  courseId  String
+  createdAt DateTime @default(now())
+  course    Course   @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  videos    Video[]
+
+
+  @@index([courseId])
+  @@map("modules")
+}
+
+model Video {
+  id             String          @id @default(uuid())
+  title          String
+  url            String
+  order          Int
+  moduleId       String
+  createdAt      DateTime        @default(now())
+  duration       Int?            @default(0)
+  progress       Progress[]
+  videoResources VideoResource[]
+  module         Module          @relation(fields: [moduleId], references: [id], onDelete: Cascade)
+
+  @@index([moduleId])
+  @@map("videos")
+}
+
+model VideoResource {
+  id        String   @id @default(uuid())
+  title     String
+  url       String
+  order     Int
+  videoId   String
+  createdAt DateTime @default(now())
+  video     Video    @relation(fields: [videoId], references: [id], onDelete: Cascade)
+
+  @@index([videoId])
+  @@map("video_resources")
+}
+
+model LearningData {
+  id        String   @id @default(uuid())
+  comment   String
+  order     Int      @default(0)
+  courseId  String
+  createdAt DateTime @default(now())
+  course    Course   @relation(fields: [courseId], references: [id], onDelete: Cascade)
+
+  @@index([courseId])
+  @@map("learning_resources")
+}
+
+model Resource {
+  id          String               @id @default(uuid())
+  type        ResourceType
+  createdAt   DateTime             @default(now())
+  file        String
+  price       Float?
+  discount    Float?               @default(0)
+  status      ResourceStatus
+  thumbnail   String?
+  title       String
+  topic       String
+  uses        String?
+  enrollments ResourceEnrollment[]
+  payments    ResoursePayment[]
+  included    included[]
+  
+}
+
+model included {
+  id         String   @id @default(uuid())
+  comment    String
+  resourceId String
+  createdAt  DateTime @default(now())
+  resource   Resource @relation(fields: [resourceId], references: [id], onDelete: Cascade)
+}
+
+model Progress {
+  id           String     @id @default(uuid())
+  userId       String
+  videoId      String
+  enrollmentId String
+  progress     Int        @default(0)
+  isCompleted  Boolean    @default(false)
+  lastWatched  DateTime   @default(now())
+  completedAt  DateTime?
+  createdAt    DateTime   @default(now())
+  updatedAt    DateTime   @updatedAt
+  enrollment   Enrollment @relation(fields: [enrollmentId], references: [id])
+  user         User       @relation(fields: [userId], references: [id])
+  video        Video      @relation(fields: [videoId], references: [id])
+
+  @@unique([userId, videoId, enrollmentId])
+  @@index([userId])
+  @@index([videoId])
+  @@index([enrollmentId])
+  @@map("progress")
+}
+
+model Enrollment {
+  id            String            @id @default(uuid())
+  userId        String
+  courseId      String
+  Amount        Float
+  paymentStatus paymentStatusEnum @default(PENDING)
+  enrolledAt    DateTime          @default(now())
+  completedAt   DateTime?
+  status        EnrollmentStatus  @default(ACTIVE)
+  discount      Float             @default(0)
+  refund        Refund[]
+  course        Course            @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  user          User              @relation(fields: [userId], references: [id])
+  progress      Progress[]
+
+  @@unique([userId, courseId])
+  @@index([userId])
+  @@index([courseId])
+  @@map("enrollments")
+}
+
+model ResourceEnrollment {
+  id            String            @id @default(uuid())
+  userId        String
+  resourceId    String
+  Amount        Float
+  paymentStatus paymentStatusEnum @default(PENDING)
+  enrolledAt    DateTime          @default(now())
+  resource      Resource          @relation(fields: [resourceId], references: [id], onDelete: Cascade)
+  user          User              @relation(fields: [userId], references: [id])
+    @@unique([userId, resourceId]) // Add this line
+
+}
+
+model Payment {
+  id             String            @id @default(uuid())
+  courseId       String
+  paymentMethod  String
+  paymentStatus  paymentStatusEnum @default(PENDING)
+  paymentAmount  Float             @default(0)
+  payableAmount  Float             @default(0)
+  paymentDate    DateTime          @default(now())
+  transactionId  String?
+  userId         String
+  createdAt      DateTime          @default(now())
+  updatedAt      DateTime          @default(now())
+  discountAmount Float             @default(0)
+  course         Course            @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  user           User              @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model ResoursePayment {
+  id            String            @id @default(uuid())
+  paymentMethod String
+  paymentStatus paymentStatusEnum @default(PENDING)
+  paymentAmount Float             @default(0)
+  payableAmount Float             @default(0)
+  paymentDate   DateTime          @default(now())
+  transactionId String?
+  userId        String
+  resourceId    String
+  createdAt     DateTime          @default(now())
+  updatedAt     DateTime          @default(now())
+  resource      Resource          @relation(fields: [resourceId], references: [id], onDelete: Cascade)
+  user          User              @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Review {
+  id        String   @id @default(uuid())
+  rating    Int      @default(5)
+  comment   String
+  userId    String
+  courseId  String
+  createdAt DateTime @default(now())
+  course    Course   @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  user      User     @relation(fields: [userId], references: [id])
+}
+
+model Contact {
+  id          String @id @default(uuid())
+  name        String
+  email       String
+  description String
+}
+
+model Subscription {
+  id              String    @id @default(uuid())
+  email           String
+  isAgreed        Boolean   @default(false)
+  confirmationToken String?  @unique
+  tokenExpiresAt  DateTime?
+  createdAt       DateTime  @default(now())
+}
+
+model File {
+  id        String   @id @default(uuid())
+  url       String
+  altText   String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model MyResume {
+  id        String   @id @default(uuid())
+  url       String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Refund {
+  id           String       @id @default(uuid())
+  userId       String
+  enrollmentId String
+  invoice      String
+  refundStatus RefundStatus @default(PENDING)
+  enrollment   Enrollment   @relation(fields: [enrollmentId], references: [id], onDelete: Cascade)
+}
+
+enum RefundStatus {
+  PENDING
+  APPROVED
+  REJECTED
+}
+
+enum UserRole {
+  ADMIN
+  SUPER_ADMIN
+  USER
+}
+
+enum UserStatus {
+  ACTIVE
+  INACTIVE
+  BLOCKED
+}
+
+enum ResourceStatus {
+  FREE
+  PAID
+}
+
+enum ResourceType {
+  PDF
+  DOC
+  LINK
+  OTHERS
+}
+
+enum SkillLevel {
+  BEGINNER
+  INTERMEDIATE
+  ADVANCED
+}
+
+enum CourseType {
+  PAID
+  FREE
+}
+
+enum CourseStatus {
+  UPCOMING
+  ONGOING
+}
+
+enum EnrollmentStatus {
+  ACTIVE
+  COMPLETED
+  CANCELLED
+}
+
+enum paymentStatusEnum {
+  PENDING
+  SUCCEEDED
+  FAILED
+  REFUNDED
+}
+
+
+model Coupon {
+  id               String          @id @default(uuid())
+  code             String          @unique
+  description      String?
+  discountType     DiscountType    @default(PERCENTAGE)
+  discountValue    Float
+  minPurchase      Float?          @default(0)
+  maxDiscount      Float?
+  startDate        DateTime
+  expiryDate       DateTime
+  usageLimit       Int?            // Maximum number of times coupon can be used
+  usageCount       Int             @default(0) // How many times it's been used
+  isSingleUse      Boolean         @default(false) // If true, can only be used once per user
+  isActive         Boolean         @default(true)
+  createdAt        DateTime        @default(now())
+  updatedAt        DateTime        @updatedAt
+  couponUsage      CouponUsage[]
+
+  @@map("coupons")
+}
+
+model CouponUsage {
+  id        String   @id @default(uuid())
+  userId    String
+  couponId  String
+  usedAt    DateTime @default(now())
+  orderId   String   // Reference to payment ID (Payment.id or ResoursePayment.id)
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  coupon    Coupon   @relation(fields: [couponId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, couponId, orderId]) // Prevent duplicate usage per order
+  @@index([userId])
+  @@index([couponId])
+  @@index([orderId])
+  @@map("coupon_usage")
+}
+enum DiscountType {
+  PERCENTAGE
+  FIXED_AMOUNT
+}
+
+enum OrderType {
+  COURSE_PAYMENT
+  RESOURCE_PAYMENT
+}
+

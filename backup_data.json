@@ -1,0 +1,1169 @@
+{
+  "user": [
+    {
+      "id": "cmepn7t1q0000jnc4n8sfti99",
+      "name": "Morshed Ali masud",
+      "email": "morshedalimasud3@gmail.com",
+      "phoneNumber": null,
+      "profileImage": "https://lh3.googleusercontent.com/a/ACg8ocLtDhaCWa7P5mAk877f0tKywIxs6ucCY6cLTz2qBoNsvX3r2k8=s96-c",
+      "password": "123456",
+      "role": "USER",
+      "status": "ACTIVE",
+      "createdAt": "2025-08-24T12:06:52.623Z",
+      "updatedAt": "2025-08-24T12:06:52.623Z",
+      "expiresAt": null,
+      "isEmailVerified": true,
+      "otp": null,
+      "city": null,
+      "fullAddress": null,
+      "postalCode": null,
+      "state": null,
+      "street": null,
+      "houseNumber": null
+    },
+    {
+      "id": "cmepk4oh60000jn1jxbr7sosl",
+      "name": "Super Admin",
+      "email": "admin@gmail.com",
+      "phoneNumber": "1234567890",
+      "profileImage": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756037368749_file",
+      "password": "$2b$12$u3bvLxqa..d.mEkTqA.btObexI7h2KdDnl1QV8GV8jxpY.iJ4Nqyq",
+      "role": "SUPER_ADMIN",
+      "status": "ACTIVE",
+      "createdAt": "2025-08-24T10:40:27.883Z",
+      "updatedAt": "2025-08-24T12:09:29.324Z",
+      "expiresAt": null,
+      "isEmailVerified": true,
+      "otp": null,
+      "city": null,
+      "fullAddress": null,
+      "postalCode": null,
+      "state": null,
+      "street": null,
+      "houseNumber": null
+    },
+    {
+      "id": "cmepktnxr0002jn1jwr77qphm",
+      "name": "Alma Kovačević",
+      "email": "alma.hmehmedovic@gmail.com",
+      "phoneNumber": null,
+      "profileImage": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756063759317_file",
+      "password": "$2b$12$dq5KSpUS6o6riXV7hR/M6.AaojNfCR35q0nbNmsRWctS2QI/CBQjG",
+      "role": "USER",
+      "status": "ACTIVE",
+      "createdAt": "2025-08-24T10:59:53.583Z",
+      "updatedAt": "2025-08-24T19:29:19.652Z",
+      "expiresAt": null,
+      "isEmailVerified": true,
+      "otp": null,
+      "city": "Soest",
+      "fullAddress": "Gotlandweg 135, 59494 Soest, Germany",
+      "postalCode": "59494",
+      "state": "Germany",
+      "street": "Gotlandweg",
+      "houseNumber": "135"
+    },
+    {
+      "id": "cmepkjbcg0001jn1j85tkvxv3",
+      "name": "Haris Kovačević",
+      "email": "hariskovacevi@gmail.com",
+      "phoneNumber": null,
+      "profileImage": null,
+      "password": "$2b$12$C9oxuf2jpklx9rXnMZ7VOud3unEdo8lmSsKvt4DlznRGOaZ.4e35.",
+      "role": "SUPER_ADMIN",
+      "status": "ACTIVE",
+      "createdAt": "2025-08-24T10:51:50.704Z",
+      "updatedAt": "2025-08-24T19:47:58.770Z",
+      "expiresAt": null,
+      "isEmailVerified": true,
+      "otp": null,
+      "city": "Soest",
+      "fullAddress": "Gotlandweg 135, 59494 Soest, Germany",
+      "postalCode": "59494",
+      "state": "Germany",
+      "street": "Gotlandweg",
+      "houseNumber": "135"
+    },
+    {
+      "id": "cmevr1gon0001jnc42a4qoeeo",
+      "name": "shorif uddin",
+      "email": "shorifuddin.work@gmail.com",
+      "phoneNumber": null,
+      "profileImage": "https://lh3.googleusercontent.com/a/ACg8ocLoaRnkN-V94HChMvI948JhT_5eJHAY0kO_jmlhNnYIqSDoEg=s96-c",
+      "password": "123456",
+      "role": "USER",
+      "status": "ACTIVE",
+      "createdAt": "2025-08-28T18:40:32.183Z",
+      "updatedAt": "2025-08-28T18:40:32.183Z",
+      "expiresAt": null,
+      "isEmailVerified": true,
+      "otp": null,
+      "city": null,
+      "fullAddress": null,
+      "postalCode": null,
+      "state": null,
+      "street": null,
+      "houseNumber": null
+    },
+    {
+      "id": "cmevx8qyl0002jnc4oe92kb7i",
+      "name": "Harish Murugeswaran",
+      "email": "hrsm1499@gmail.com",
+      "phoneNumber": null,
+      "profileImage": "https://lh3.googleusercontent.com/a/ACg8ocL8uc-p_vY8WcppFqjswqfKnajOPrLZlS_QhGDgTNHWlDmSag=s96-c",
+      "password": "123456",
+      "role": "USER",
+      "status": "ACTIVE",
+      "createdAt": "2025-08-28T21:34:09.789Z",
+      "updatedAt": "2025-08-28T21:34:09.789Z",
+      "expiresAt": null,
+      "isEmailVerified": true,
+      "otp": null,
+      "city": null,
+      "fullAddress": null,
+      "postalCode": null,
+      "state": null,
+      "street": null,
+      "houseNumber": null
+    },
+    {
+      "id": "cmew4p7oy0000vc60sk7a0l3j",
+      "name": "mehavi",
+      "email": "mehavi8978@noidem.com",
+      "phoneNumber": null,
+      "profileImage": null,
+      "password": "$2b$12$blXrS.1kSGxz/0sPNYm3XOH80wzub7WVJOOgCMX8r9ltd8YiSrYNK",
+      "role": "USER",
+      "status": "ACTIVE",
+      "createdAt": "2025-08-29T01:02:55.281Z",
+      "updatedAt": "2025-08-29T01:03:20.351Z",
+      "expiresAt": null,
+      "isEmailVerified": true,
+      "otp": null,
+      "city": null,
+      "fullAddress": null,
+      "postalCode": null,
+      "state": null,
+      "street": null,
+      "houseNumber": null
+    },
+    {
+      "id": "cmezrvqwo0000jnz9ka2sg7bt",
+      "name": "Test User",
+      "email": "borir71945@futurejs.com",
+      "phoneNumber": null,
+      "profileImage": null,
+      "password": "$2b$12$FqZVQVAJKaw70ilmRluHg.0Rrmyn6F8qA4Gc0zLhlBwwdYgY6.5LS",
+      "role": "USER",
+      "status": "ACTIVE",
+      "createdAt": "2025-08-31T14:15:09.817Z",
+      "updatedAt": "2025-08-31T14:15:27.210Z",
+      "expiresAt": null,
+      "isEmailVerified": true,
+      "otp": null,
+      "city": null,
+      "fullAddress": null,
+      "postalCode": null,
+      "state": null,
+      "street": null,
+      "houseNumber": null
+    }
+  ],
+  "course": [
+    {
+      "id": "eee33866-7f0a-4a34-9c07-bc0d08a836ad",
+      "title": "Writing Maintainable Code and Documentation with Doxygen",
+      "subtitle": "Software development",
+      "price": 110,
+      "courseType": "PAID",
+      "level": "BEGINNER",
+      "duration": 165,
+      "language": "English",
+      "classes": "12",
+      "description": "This hands-on course teaches you how to write clean, maintainable code and generate professional software documentation using Doxygen — the industry-standard tool. Whether you’re an embedded systems developer, a C/C++ programmer, or someone just getting started with technical documentation, this course will help you create readable, well-structured, and evolving documentation alongside your codebase.\nBy combining best coding practices with modern documentation techniques, you'll streamline your development process, improve code clarity, and make onboarding for future developers effortless.",
+      "demoVideo": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756032517655_file",
+      "thumnail": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756032520703_file",
+      "status": "ONGOING",
+      "createdAt": "2025-08-24T10:48:40.869Z",
+      "updatedAt": "2025-09-02T14:39:22.338Z",
+      "releaseDate": null,
+      "discount": 50
+    },
+    {
+      "id": "ddf05423-0187-425e-aa83-86244919d8e6",
+      "title": "C Programming Basics for Power Electronics Engineers",
+      "subtitle": "Software development",
+      "price": 210,
+      "courseType": "PAID",
+      "level": "BEGINNER",
+      "duration": 345,
+      "language": "English",
+      "classes": "16",
+      "description": "This course provides a practical, hands-on introduction to the C language—tailored for embedded systems and engineering applications. Starting from the very basics, you’ll learn how to write clean, modular, and maintainable code, understand memory management, and use pointers effectively. You’ll also work with structures, file I/O, and preprocessor directives to build scalable and efficient programs.\nThrough focused examples and real-world coding exercises, you’ll gain the confidence to use C in control systems, firmware development, and simulation tasks commonly found in the power electronics field.\nWhether you're just starting out or want to solidify your C skills in a hardware-oriented context, this course will give you the tools to code with clarity and precision.",
+      "demoVideo": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756033018572_file",
+      "thumnail": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756033021153_file",
+      "status": "ONGOING",
+      "createdAt": "2025-08-24T10:57:01.321Z",
+      "updatedAt": "2025-09-04T05:06:05.881Z",
+      "releaseDate": "2025-09-07T00:00:00.000Z",
+      "discount": 50
+    },
+    {
+      "id": "7dad186c-8de7-478d-9603-4f2b9ed03dd9",
+      "title": "C2000 Basics: Foundations for Digital Power Control",
+      "subtitle": "Microcontroller Basics",
+      "price": 210,
+      "courseType": "PAID",
+      "level": "BEGINNER",
+      "duration": 330,
+      "language": "English",
+      "classes": "20",
+      "description": "This hands-on course introduces you to Texas Instruments’ C2000 microcontrollers — the foundation for modern digital control in power electronics. Whether you’re an embedded systems engineer, a student entering the field, or a developer looking to expand into digital power control, this course gives you the practical skills to get started.\n\nBy working directly with the LAUNCHXL-F280049C evaluation board, you’ll learn how to set up your development environment, build and debug your first applications, and configure key C2000 subsystems such as GPIO, timers, interrupts, analog peripherals, PWM, and eCAP. Through real hardware demonstrations and step-by-step examples, you’ll gain the confidence to write efficient embedded code and prepare for advanced topics in C2000 programming and digital control.",
+      "demoVideo": "",
+      "thumnail": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756813334725_file",
+      "status": "UPCOMING",
+      "createdAt": "2025-09-02T11:23:42.811Z",
+      "updatedAt": "2025-09-02T11:42:14.951Z",
+      "releaseDate": "2025-12-01T00:00:00.000Z",
+      "discount": 50
+    }
+  ],
+  "module": [
+    {
+      "id": "9f5c4477-373b-4302-8fb3-dbb769059e23",
+      "title": "Conditional Statements, Loops, Functions, and Modular Programming",
+      "order": 1,
+      "courseId": "ddf05423-0187-425e-aa83-86244919d8e6",
+      "createdAt": "2025-09-02T17:33:08.794Z"
+    },
+    {
+      "id": "a4613082-1293-48c7-8913-011a1eb8a5de",
+      "title": "Arrays, Pointers, and Advanced Memory Management in C",
+      "order": 2,
+      "courseId": "ddf05423-0187-425e-aa83-86244919d8e6",
+      "createdAt": "2025-09-02T17:38:33.638Z"
+    },
+    {
+      "id": "7bd454e4-0690-4bcd-a5c1-556ee129fd11",
+      "title": "Structures, Unions, File Handling and Preprocessor",
+      "order": 3,
+      "courseId": "ddf05423-0187-425e-aa83-86244919d8e6",
+      "createdAt": "2025-09-02T17:42:42.811Z"
+    },
+    {
+      "id": "f7ee0a9d-f31b-4bd2-90e0-c6b49d272dc8",
+      "title": "Introduction to C Programming and Basic Syntax",
+      "order": 4,
+      "courseId": "ddf05423-0187-425e-aa83-86244919d8e6",
+      "createdAt": "2025-09-02T17:26:35.912Z"
+    },
+    {
+      "id": "63ff720c-7c63-467b-afa3-d72aed538777",
+      "title": "Introduction to Software Documentation",
+      "order": 1,
+      "courseId": "eee33866-7f0a-4a34-9c07-bc0d08a836ad",
+      "createdAt": "2025-08-24T10:48:41.486Z"
+    },
+    {
+      "id": "91328f98-9123-4dfe-8eb8-6d4d5394e1a7",
+      "title": "Getting Started with Doxygen",
+      "order": 2,
+      "courseId": "eee33866-7f0a-4a34-9c07-bc0d08a836ad",
+      "createdAt": "2025-08-24T11:21:52.175Z"
+    },
+    {
+      "id": "28654fb4-22d0-4ff8-966f-7aa3fc0a1730",
+      "title": "Writing Effective Code Comments",
+      "order": 3,
+      "courseId": "eee33866-7f0a-4a34-9c07-bc0d08a836ad",
+      "createdAt": "2025-08-24T14:15:13.379Z"
+    },
+    {
+      "id": "2f2d976e-0f45-4650-b8f1-1dcdc692fd67",
+      "title": "Advanced Doxygen Features",
+      "order": 4,
+      "courseId": "eee33866-7f0a-4a34-9c07-bc0d08a836ad",
+      "createdAt": "2025-08-24T14:22:19.880Z"
+    }
+  ],
+  "video": [
+    {
+      "id": "5662ed5f-707e-46f3-b72e-62e742979c75",
+      "title": "Why documentation matters ",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756032532371_file",
+      "order": 1,
+      "moduleId": "63ff720c-7c63-467b-afa3-d72aed538777",
+      "createdAt": "2025-08-24T10:48:53.121Z",
+      "duration": 0
+    },
+    {
+      "id": "565e407a-2ac8-4aa5-8234-2b95a2831674",
+      "title": "Types of software documentation",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756032547031_file",
+      "order": 2,
+      "moduleId": "63ff720c-7c63-467b-afa3-d72aed538777",
+      "createdAt": "2025-08-24T10:49:07.837Z",
+      "duration": 0
+    },
+    {
+      "id": "25f3d923-4289-43a1-95d9-e02cb2b1a430",
+      "title": "Introduction to Doxygen and documentation-driven development",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756032560430_file",
+      "order": 3,
+      "moduleId": "63ff720c-7c63-467b-afa3-d72aed538777",
+      "createdAt": "2025-08-24T10:49:21.206Z",
+      "duration": 0
+    },
+    {
+      "id": "8493a43a-aa04-4524-8848-c48cddf7bc24",
+      "title": "Installing Doxygen and Graphviz",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756034518588_file",
+      "order": 1,
+      "moduleId": "91328f98-9123-4dfe-8eb8-6d4d5394e1a7",
+      "createdAt": "2025-08-24T11:21:59.335Z",
+      "duration": 0
+    },
+    {
+      "id": "c92cc802-225c-42e2-bcc7-4e267603f985",
+      "title": "Installing CodeBlocks and initial project setup",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756044225003_file",
+      "order": 2,
+      "moduleId": "91328f98-9123-4dfe-8eb8-6d4d5394e1a7",
+      "createdAt": "2025-08-24T14:03:47.093Z",
+      "duration": 0
+    },
+    {
+      "id": "174482ee-b951-4c01-a952-3e3c81e09d40",
+      "title": "Setting up a basic Doxygen configuration",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756044255219_file",
+      "order": 3,
+      "moduleId": "91328f98-9123-4dfe-8eb8-6d4d5394e1a7",
+      "createdAt": "2025-08-24T14:04:17.507Z",
+      "duration": 0
+    },
+    {
+      "id": "10ca97e0-e447-48b6-bd14-e921caeb30a1",
+      "title": "Documenting functions, structures and files",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756044966505_file",
+      "order": 1,
+      "moduleId": "28654fb4-22d0-4ff8-966f-7aa3fc0a1730",
+      "createdAt": "2025-08-24T14:16:13.826Z",
+      "duration": 0
+    },
+    {
+      "id": "27554e70-4a35-4c59-a1a9-527315bd6903",
+      "title": "Documenting modules, variables, defines and more",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756045011599_file",
+      "order": 2,
+      "moduleId": "28654fb4-22d0-4ff8-966f-7aa3fc0a1730",
+      "createdAt": "2025-08-24T14:16:54.876Z",
+      "duration": 0
+    },
+    {
+      "id": "24cc996b-a43b-4a46-874b-0faf5f726ffe",
+      "title": "Best practices for maintainable software",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756045024689_file",
+      "order": 3,
+      "moduleId": "28654fb4-22d0-4ff8-966f-7aa3fc0a1730",
+      "createdAt": "2025-08-24T14:17:05.687Z",
+      "duration": 0
+    },
+    {
+      "id": "61a89bb3-a28a-4bf5-8449-c7a0debadd74",
+      "title": "Designing a multipage documentation",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756045354920_file",
+      "order": 1,
+      "moduleId": "2f2d976e-0f45-4650-b8f1-1dcdc692fd67",
+      "createdAt": "2025-08-24T14:22:36.242Z",
+      "duration": 0
+    },
+    {
+      "id": "95efcd36-418b-4623-b827-4e0a0bafa963",
+      "title": "Introduction to C preprocessor directives",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756835008091_file",
+      "order": 3,
+      "moduleId": "7bd454e4-0690-4bcd-a5c1-556ee129fd11",
+      "createdAt": "2025-09-02T17:43:46.565Z",
+      "duration": 0
+    },
+    {
+      "id": "10928c0d-92df-442d-8310-56ebfa17ddc9",
+      "title": "Functions",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756834482998_file",
+      "order": 3,
+      "moduleId": "9f5c4477-373b-4302-8fb3-dbb769059e23",
+      "createdAt": "2025-09-02T17:34:44.669Z",
+      "duration": 0
+    },
+    {
+      "id": "a913aa0e-7244-4721-b57e-de2a778d58ba",
+      "title": "Code modularity and scope",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756834515617_file",
+      "order": 4,
+      "moduleId": "9f5c4477-373b-4302-8fb3-dbb769059e23",
+      "createdAt": "2025-09-02T17:35:18.659Z",
+      "duration": 0
+    },
+    {
+      "id": "5401e211-5ce7-4a47-a5ce-93106779096c",
+      "title": "Loops",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756834464155_file",
+      "order": 2,
+      "moduleId": "9f5c4477-373b-4302-8fb3-dbb769059e23",
+      "createdAt": "2025-09-02T17:34:27.192Z",
+      "duration": 0
+    },
+    {
+      "id": "1a76b3dd-7cd4-4e98-8aec-1f8fe9fe0830",
+      "title": "Using Markdown-style documentation",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756045383176_file",
+      "order": 2,
+      "moduleId": "2f2d976e-0f45-4650-b8f1-1dcdc692fd67",
+      "createdAt": "2025-08-24T14:23:04.737Z",
+      "duration": 0
+    },
+    {
+      "id": "300a49bf-65d6-44bd-943d-8b1426fdd6b2",
+      "title": "Customizing Doxygen Output: Layout, Styling and PDF Generation",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756045435504_file",
+      "order": 3,
+      "moduleId": "2f2d976e-0f45-4650-b8f1-1dcdc692fd67",
+      "createdAt": "2025-08-24T14:24:00.131Z",
+      "duration": 0
+    },
+    {
+      "id": "907c1cae-0471-4760-b473-97d8b4c1b746",
+      "title": "C Programming Setup: Code::Blocks installation and compilation basics",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756836193668_file",
+      "order": 2,
+      "moduleId": "f7ee0a9d-f31b-4bd2-90e0-c6b49d272dc8",
+      "createdAt": "2025-09-02T18:03:14.766Z",
+      "duration": 0
+    },
+    {
+      "id": "97de97c3-57e5-4296-84d5-beb4a71dd10a",
+      "title": "Conditional statements",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756834428686_file",
+      "order": 1,
+      "moduleId": "9f5c4477-373b-4302-8fb3-dbb769059e23",
+      "createdAt": "2025-09-02T17:33:52.523Z",
+      "duration": 0
+    },
+    {
+      "id": "eb538412-304c-40d4-aca8-bc480bbc7d31",
+      "title": "Advanced Pointers and Qualifiers in C",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756834815890_file",
+      "order": 4,
+      "moduleId": "a4613082-1293-48c7-8913-011a1eb8a5de",
+      "createdAt": "2025-09-02T17:40:18.330Z",
+      "duration": 0
+    },
+    {
+      "id": "150bff00-6817-49e6-8cdd-f0397e617988",
+      "title": "Identifiers, Variables and Constants",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756836257077_file",
+      "order": 3,
+      "moduleId": "f7ee0a9d-f31b-4bd2-90e0-c6b49d272dc8",
+      "createdAt": "2025-09-02T18:04:19.137Z",
+      "duration": 0
+    },
+    {
+      "id": "c6af15bc-cfa1-4f1a-b0e0-b38055de657e",
+      "title": "Structures and unions",
+      "url": "",
+      "order": 1,
+      "moduleId": "7bd454e4-0690-4bcd-a5c1-556ee129fd11",
+      "createdAt": "2025-09-02T17:42:42.863Z",
+      "duration": 0
+    },
+    {
+      "id": "547c9692-6162-437d-bd3b-4916af911790",
+      "title": "Basic data types",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756836326794_file",
+      "order": 4,
+      "moduleId": "f7ee0a9d-f31b-4bd2-90e0-c6b49d272dc8",
+      "createdAt": "2025-09-02T18:05:28.692Z",
+      "duration": 0
+    },
+    {
+      "id": "037f2ea5-ee35-47f4-a7b6-4e21a05e70da",
+      "title": "File handling in C",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756834981200_file",
+      "order": 2,
+      "moduleId": "7bd454e4-0690-4bcd-a5c1-556ee129fd11",
+      "createdAt": "2025-09-02T17:43:11.655Z",
+      "duration": 0
+    },
+    {
+      "id": "e06deb25-5834-4021-aace-43617886f569",
+      "title": "Arrays",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756834740238_file",
+      "order": 1,
+      "moduleId": "a4613082-1293-48c7-8913-011a1eb8a5de",
+      "createdAt": "2025-09-02T17:39:02.128Z",
+      "duration": 0
+    },
+    {
+      "id": "9b434675-d287-44d9-be25-0c1470d9c93f",
+      "title": "Pointers",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756834769261_file",
+      "order": 2,
+      "moduleId": "a4613082-1293-48c7-8913-011a1eb8a5de",
+      "createdAt": "2025-09-02T17:39:31.028Z",
+      "duration": 0
+    },
+    {
+      "id": "7a0ef1a5-b83a-4038-96e6-981923208f58",
+      "title": "Dynamic memory allocation",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756834786531_file",
+      "order": 3,
+      "moduleId": "a4613082-1293-48c7-8913-011a1eb8a5de",
+      "createdAt": "2025-09-02T17:39:47.761Z",
+      "duration": 0
+    },
+    {
+      "id": "2672678a-4f79-49cf-a3c4-c7d294e660c5",
+      "title": "C Programming Overview: Language history and program structure",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756836125326_file",
+      "order": 1,
+      "moduleId": "f7ee0a9d-f31b-4bd2-90e0-c6b49d272dc8",
+      "createdAt": "2025-09-02T18:02:06.448Z",
+      "duration": 0
+    },
+    {
+      "id": "e05b514f-05f7-4244-a1a9-5958bcb9a83d",
+      "title": "Operators",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756836461441_file",
+      "order": 5,
+      "moduleId": "f7ee0a9d-f31b-4bd2-90e0-c6b49d272dc8",
+      "createdAt": "2025-09-02T18:08:04.102Z",
+      "duration": 0
+    }
+  ],
+  "videoResource": [
+    {
+      "id": "99cedcdd-c74c-445b-9260-3b9e7adfb9c9",
+      "title": "CodeBlocks project",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756044227188_file",
+      "order": 1,
+      "videoId": "c92cc802-225c-42e2-bcc7-4e267603f985",
+      "createdAt": "2025-08-24T14:03:47.328Z"
+    },
+    {
+      "id": "44021b65-7da8-4cc9-a43c-08f979341ecc",
+      "title": "Basic doxygen configuration",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756044257593_file",
+      "order": 1,
+      "videoId": "174482ee-b951-4c01-a952-3e3c81e09d40",
+      "createdAt": "2025-08-24T14:04:17.719Z"
+    },
+    {
+      "id": "da92d862-a048-41f9-b5a7-615061ab67f7",
+      "title": "Documenting functions, structures and files",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756044973918_file",
+      "order": 1,
+      "videoId": "10ca97e0-e447-48b6-bd14-e921caeb30a1",
+      "createdAt": "2025-08-24T14:16:14.069Z"
+    },
+    {
+      "id": "b4b8bfe7-261d-4876-95bf-d7bc902aa225",
+      "title": "Documenting modules, variables, defines and more",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756045014938_file",
+      "order": 1,
+      "videoId": "27554e70-4a35-4c59-a1a9-527315bd6903",
+      "createdAt": "2025-08-24T14:16:55.122Z"
+    },
+    {
+      "id": "3b5d765a-3358-49f5-a0cb-4c69eb994e0f",
+      "title": "Designing a multipage documentation",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756045356850_file",
+      "order": 1,
+      "videoId": "61a89bb3-a28a-4bf5-8449-c7a0debadd74",
+      "createdAt": "2025-08-24T14:22:37.005Z"
+    },
+    {
+      "id": "41e03b4b-4fd9-4885-8ee5-69022dabf279",
+      "title": "Using Markdown-style documentation",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756045384822_file",
+      "order": 1,
+      "videoId": "1a76b3dd-7cd4-4e98-8aec-1f8fe9fe0830",
+      "createdAt": "2025-08-24T14:23:04.937Z"
+    },
+    {
+      "id": "8935c4c4-b60e-4c9c-a31b-c27ace88fcd7",
+      "title": "Customizing Doxygen Output: Layout, Styling and PDF Generation",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756045440326_file",
+      "order": 1,
+      "videoId": "300a49bf-65d6-44bd-943d-8b1426fdd6b2",
+      "createdAt": "2025-08-24T14:24:00.624Z"
+    },
+    {
+      "id": "fe872614-04bf-4f2a-9f63-9ec94d13f12f",
+      "title": "Functions",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756834484737_file",
+      "order": 1,
+      "videoId": "10928c0d-92df-442d-8310-56ebfa17ddc9",
+      "createdAt": "2025-09-02T17:34:44.842Z"
+    },
+    {
+      "id": "694d3fc8-ff4b-4092-b943-ac913906d1ba",
+      "title": "Code modularity and scope",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756834518714_file",
+      "order": 1,
+      "videoId": "a913aa0e-7244-4721-b57e-de2a778d58ba",
+      "createdAt": "2025-09-02T17:35:18.824Z"
+    },
+    {
+      "id": "74f06aa7-a53f-458a-b47e-0b77e98ead72",
+      "title": "Loops",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756834467248_file",
+      "order": 1,
+      "videoId": "5401e211-5ce7-4a47-a5ce-93106779096c",
+      "createdAt": "2025-09-02T17:34:27.355Z"
+    },
+    {
+      "id": "8354e3ce-1d08-4bb3-9cb7-bd5f45829022",
+      "title": "Conditional statements",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756834432610_file",
+      "order": 1,
+      "videoId": "97de97c3-57e5-4296-84d5-beb4a71dd10a",
+      "createdAt": "2025-09-02T17:33:52.746Z"
+    },
+    {
+      "id": "8ea0e24e-6c08-4d3a-bcc4-09bfce42f423",
+      "title": "Structures, unions and enumerations",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756962183193_file",
+      "order": 1,
+      "videoId": "c6af15bc-cfa1-4f1a-b0e0-b38055de657e",
+      "createdAt": "2025-09-02T17:42:42.916Z"
+    },
+    {
+      "id": "17ae102b-7897-4785-a0ca-7a0f420bb295",
+      "title": "File handling in C",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756834991713_file",
+      "order": 1,
+      "videoId": "037f2ea5-ee35-47f4-a7b6-4e21a05e70da",
+      "createdAt": "2025-09-02T17:43:11.870Z"
+    },
+    {
+      "id": "2a9e3b00-e38e-479c-bc00-ae955b02a79c",
+      "title": "Advanced Pointers and Qualifiers in C",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756834818378_file",
+      "order": 1,
+      "videoId": "eb538412-304c-40d4-aca8-bc480bbc7d31",
+      "createdAt": "2025-09-02T17:40:18.453Z"
+    },
+    {
+      "id": "d7ed866a-c529-42ec-ac41-60241cd3adc1",
+      "title": "C Programming Setup: Code::Blocks installation and compilation basics",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756836194834_file",
+      "order": 1,
+      "videoId": "907c1cae-0471-4760-b473-97d8b4c1b746",
+      "createdAt": "2025-09-02T18:03:14.928Z"
+    },
+    {
+      "id": "d9d809c1-5b75-41b6-8146-8dbd7720128b",
+      "title": "Arrays",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756834742190_file",
+      "order": 1,
+      "videoId": "e06deb25-5834-4021-aace-43617886f569",
+      "createdAt": "2025-09-02T17:39:02.279Z"
+    },
+    {
+      "id": "495e60b5-1ad3-405f-b9ec-12a4fcbf5f1d",
+      "title": "Identifiers, Variables and Constants",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756836259204_file",
+      "order": 1,
+      "videoId": "150bff00-6817-49e6-8cdd-f0397e617988",
+      "createdAt": "2025-09-02T18:04:19.324Z"
+    },
+    {
+      "id": "a2384124-745b-4d08-8c26-90a26334df15",
+      "title": "Basic data types",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756836328783_file",
+      "order": 1,
+      "videoId": "547c9692-6162-437d-bd3b-4916af911790",
+      "createdAt": "2025-09-02T18:05:28.942Z"
+    },
+    {
+      "id": "ffecccde-6a9e-4049-9a20-1d169c1e0a80",
+      "title": "C Programming Overview: Language history and program structure",
+      "url": "",
+      "order": 1,
+      "videoId": "2672678a-4f79-49cf-a3c4-c7d294e660c5",
+      "createdAt": "2025-09-02T18:02:06.555Z"
+    },
+    {
+      "id": "b99ece26-fed9-4207-80ba-54c129544662",
+      "title": "Pointers",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756834771124_file",
+      "order": 1,
+      "videoId": "9b434675-d287-44d9-be25-0c1470d9c93f",
+      "createdAt": "2025-09-02T17:39:31.200Z"
+    },
+    {
+      "id": "2cc47ad7-1871-402e-aa9b-f6613a16e9c1",
+      "title": "Operators",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756836484178_file",
+      "order": 1,
+      "videoId": "e05b514f-05f7-4244-a1a9-5958bcb9a83d",
+      "createdAt": "2025-09-02T18:08:04.334Z"
+    },
+    {
+      "id": "1bf8f22d-17ba-4bcb-9438-df63a548bd15",
+      "title": "Dynamic memory allocation",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756834787808_file",
+      "order": 1,
+      "videoId": "7a0ef1a5-b83a-4038-96e6-981923208f58",
+      "createdAt": "2025-09-02T17:39:47.882Z"
+    },
+    {
+      "id": "69d5684e-a537-4045-b6ce-9498f98d8524",
+      "title": "Introduction to C preprocessor directives",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756835026659_file",
+      "order": 1,
+      "videoId": "95efcd36-418b-4623-b827-4e0a0bafa963",
+      "createdAt": "2025-09-02T17:43:46.950Z"
+    }
+  ],
+  "learningData": [
+    {
+      "id": "4fbd3e57-c883-4e19-b807-a96817556e24",
+      "comment": "Using function pointers and type qualifiers (const/volatile)",
+      "order": 1,
+      "courseId": "ddf05423-0187-425e-aa83-86244919d8e6",
+      "createdAt": "2025-08-24T10:57:01.516Z"
+    },
+    {
+      "id": "787fa468-8ef1-45a9-9b78-69d8b7281916",
+      "comment": "How to handle file input/output and use C preprocessor directives",
+      "order": 2,
+      "courseId": "ddf05423-0187-425e-aa83-86244919d8e6",
+      "createdAt": "2025-08-24T10:57:01.545Z"
+    },
+    {
+      "id": "6527bd86-4868-4db4-af35-2dc6cf4f5388",
+      "comment": "How to write basic C programs with input/output and data types",
+      "order": 3,
+      "courseId": "ddf05423-0187-425e-aa83-86244919d8e6",
+      "createdAt": "2025-08-24T10:57:01.572Z"
+    },
+    {
+      "id": "94928891-5dc1-4d64-9781-e39b80b31616",
+      "comment": "Use of conditional logic, loops, and functions to structure code",
+      "order": 4,
+      "courseId": "ddf05423-0187-425e-aa83-86244919d8e6",
+      "createdAt": "2025-08-24T10:57:01.601Z"
+    },
+    {
+      "id": "fd6560f0-a3a5-4e46-979d-0fa0714bd140",
+      "comment": "How to split C code into modular files and understand variable scope",
+      "order": 5,
+      "courseId": "ddf05423-0187-425e-aa83-86244919d8e6",
+      "createdAt": "2025-08-24T10:57:01.487Z"
+    },
+    {
+      "id": "a8c7ba17-e8e8-41de-a0c7-22884ef52efb",
+      "comment": "Mastering arrays, pointers, and dynamic memory allocation",
+      "order": 6,
+      "courseId": "ddf05423-0187-425e-aa83-86244919d8e6",
+      "createdAt": "2025-08-24T10:57:01.452Z"
+    },
+    {
+      "id": "a62ce74d-981c-487f-9e5b-0b468f744922",
+      "comment": "Step-by-step guide to configuring the clocking system, GPIO, and XBAR",
+      "order": 1,
+      "courseId": "7dad186c-8de7-478d-9603-4f2b9ed03dd9",
+      "createdAt": "2025-09-02T11:23:43.449Z"
+    },
+    {
+      "id": "aec230e6-e8f3-43ab-8196-5143d1217aa0",
+      "comment": "How to use timers and interrupts to control program flow and measure CPU load",
+      "order": 2,
+      "courseId": "7dad186c-8de7-478d-9603-4f2b9ed03dd9",
+      "createdAt": "2025-09-02T11:23:43.483Z"
+    },
+    {
+      "id": "59e647a1-8dfd-45bb-9365-ede9d270fd61",
+      "comment": "Practical use of analog subsystems: DAC, ADC, and comparators with real lab demos",
+      "order": 3,
+      "courseId": "7dad186c-8de7-478d-9603-4f2b9ed03dd9",
+      "createdAt": "2025-09-02T11:23:43.506Z"
+    },
+    {
+      "id": "f2bf7827-a284-4d3f-90b5-abf7aca911ab",
+      "comment": "How to generate and configure PWM signals for control applications",
+      "order": 4,
+      "courseId": "7dad186c-8de7-478d-9603-4f2b9ed03dd9",
+      "createdAt": "2025-09-02T11:23:43.530Z"
+    },
+    {
+      "id": "069732a7-6e47-4c20-aebc-1c95fe75aed9",
+      "comment": "How to capture and measure signals using the eCAP module",
+      "order": 5,
+      "courseId": "7dad186c-8de7-478d-9603-4f2b9ed03dd9",
+      "createdAt": "2025-09-02T11:23:43.553Z"
+    },
+    {
+      "id": "106f92ee-3bd5-4bd8-8eae-22ac46b853de",
+      "comment": "How to build and reuse a project skeleton for your own C2000 applications",
+      "order": 6,
+      "courseId": "7dad186c-8de7-478d-9603-4f2b9ed03dd9",
+      "createdAt": "2025-09-02T11:23:43.577Z"
+    },
+    {
+      "id": "c97e8e5d-8ca9-4edb-921f-5fc568a0c3d2",
+      "comment": "How to install Code Composer Studio, set up the toolchain, and run your first C2000 project",
+      "order": 7,
+      "courseId": "7dad186c-8de7-478d-9603-4f2b9ed03dd9",
+      "createdAt": "2025-09-02T11:23:43.396Z"
+    },
+    {
+      "id": "1b76a8b9-fb4a-452d-a79e-b9541d6ec4e8",
+      "comment": "The importance of clear documentation for long-term code maintenance",
+      "order": 1,
+      "courseId": "eee33866-7f0a-4a34-9c07-bc0d08a836ad",
+      "createdAt": "2025-08-24T10:48:41.112Z"
+    },
+    {
+      "id": "8caa4ee2-d442-4ce3-a2e3-b75b81cdaeb2",
+      "comment": "How to install and configure Doxygen, Graphviz, and supporting tools",
+      "order": 2,
+      "courseId": "eee33866-7f0a-4a34-9c07-bc0d08a836ad",
+      "createdAt": "2025-08-24T10:48:41.178Z"
+    },
+    {
+      "id": "ba909a21-6ee7-4423-832e-4cf4bd69a5e2",
+      "comment": "Step-by-step guide to documenting functions, modules, variables, and files",
+      "order": 3,
+      "courseId": "eee33866-7f0a-4a34-9c07-bc0d08a836ad",
+      "createdAt": "2025-08-24T10:48:41.221Z"
+    },
+    {
+      "id": "cc6e9bea-0af8-456b-8bbf-9911f96cef5d",
+      "comment": "How to generate clean HTML and professional-looking PDF documentation",
+      "order": 4,
+      "courseId": "eee33866-7f0a-4a34-9c07-bc0d08a836ad",
+      "createdAt": "2025-08-24T10:48:41.262Z"
+    },
+    {
+      "id": "7e25a1f8-ae2c-4cf4-bae7-979a3ee5443c",
+      "comment": "How to use advanced Doxygen features: call graphs, markdown support, custom layouts",
+      "order": 5,
+      "courseId": "eee33866-7f0a-4a34-9c07-bc0d08a836ad",
+      "createdAt": "2025-08-24T10:48:41.305Z"
+    },
+    {
+      "id": "b5c998f1-5ddc-4473-8015-8db1bdf68787",
+      "comment": "How to integrate Doxygen into real C/C++ projects and automate documentation workflows",
+      "order": 6,
+      "courseId": "eee33866-7f0a-4a34-9c07-bc0d08a836ad",
+      "createdAt": "2025-08-24T10:48:41.349Z"
+    }
+  ],
+  "resource": [],
+  "included": [],
+  "enrollment": [
+    {
+      "id": "873ebb82-efdd-4487-8ecf-587f9043d760",
+      "userId": "cmepktnxr0002jn1jwr77qphm",
+      "courseId": "eee33866-7f0a-4a34-9c07-bc0d08a836ad",
+      "Amount": 5.5,
+      "paymentStatus": "SUCCEEDED",
+      "enrolledAt": "2025-08-24T11:05:30.712Z",
+      "completedAt": null,
+      "status": "ACTIVE",
+      "discount": 0
+    },
+    {
+      "id": "32d3ce78-f3e5-496b-a8d4-3b6476707b87",
+      "userId": "cmepktnxr0002jn1jwr77qphm",
+      "courseId": "ddf05423-0187-425e-aa83-86244919d8e6",
+      "Amount": 10.5,
+      "paymentStatus": "SUCCEEDED",
+      "enrolledAt": "2025-08-24T11:09:44.763Z",
+      "completedAt": null,
+      "status": "ACTIVE",
+      "discount": 95
+    },
+    {
+      "id": "18b70d3d-baab-47fb-8329-850ce7332760",
+      "userId": "cmew4p7oy0000vc60sk7a0l3j",
+      "courseId": "eee33866-7f0a-4a34-9c07-bc0d08a836ad",
+      "Amount": 110,
+      "paymentStatus": "SUCCEEDED",
+      "enrolledAt": "2025-08-29T01:59:29.014Z",
+      "completedAt": null,
+      "status": "ACTIVE",
+      "discount": 0
+    },
+    {
+      "id": "bfb1773e-abac-41ae-85e5-11591952457f",
+      "userId": "cmew4p7oy0000vc60sk7a0l3j",
+      "courseId": "ddf05423-0187-425e-aa83-86244919d8e6",
+      "Amount": 210,
+      "paymentStatus": "SUCCEEDED",
+      "enrolledAt": "2025-08-30T21:42:55.621Z",
+      "completedAt": null,
+      "status": "ACTIVE",
+      "discount": 0
+    }
+  ],
+  "resourceEnrollment": [],
+  "payment": [
+    {
+      "id": "4f35bd83-dd94-4b5d-9a93-42fc814ceaae",
+      "courseId": "eee33866-7f0a-4a34-9c07-bc0d08a836ad",
+      "paymentMethod": "PayPal",
+      "paymentStatus": "SUCCEEDED",
+      "paymentAmount": 5.5,
+      "payableAmount": 0,
+      "paymentDate": "2025-08-24T11:04:49.553Z",
+      "transactionId": "129941649E212892N",
+      "userId": "cmepktnxr0002jn1jwr77qphm",
+      "createdAt": "2025-08-24T11:04:49.553Z",
+      "updatedAt": "2025-08-24T11:04:49.553Z",
+      "discountAmount": 0
+    },
+    {
+      "id": "480c33eb-f322-40dd-8aca-5674ad34ddbb",
+      "courseId": "ddf05423-0187-425e-aa83-86244919d8e6",
+      "paymentMethod": "Stripe",
+      "paymentStatus": "SUCCEEDED",
+      "paymentAmount": 10.5,
+      "payableAmount": 0,
+      "paymentDate": "2025-08-24T11:09:46.497Z",
+      "transactionId": "pi_3RzbnxKIZuSQ9lSp0n0YRYnJ",
+      "userId": "cmepktnxr0002jn1jwr77qphm",
+      "createdAt": "2025-08-24T11:09:46.497Z",
+      "updatedAt": "2025-08-24T11:09:46.497Z",
+      "discountAmount": 0
+    },
+    {
+      "id": "94a06fa9-e136-488d-b8bd-0e08219eec63",
+      "courseId": "eee33866-7f0a-4a34-9c07-bc0d08a836ad",
+      "paymentMethod": "Stripe",
+      "paymentStatus": "SUCCEEDED",
+      "paymentAmount": 110,
+      "payableAmount": 0,
+      "paymentDate": "2025-08-29T01:59:30.072Z",
+      "transactionId": "pi_3S1HbBAQHXnHJC4s3cvsaakZ",
+      "userId": "cmew4p7oy0000vc60sk7a0l3j",
+      "createdAt": "2025-08-29T01:59:30.072Z",
+      "updatedAt": "2025-08-29T01:59:30.072Z",
+      "discountAmount": 0
+    },
+    {
+      "id": "26b34721-636f-43b6-9e80-c2f39f3a4aef",
+      "courseId": "ddf05423-0187-425e-aa83-86244919d8e6",
+      "paymentMethod": "Stripe",
+      "paymentStatus": "SUCCEEDED",
+      "paymentAmount": 210,
+      "payableAmount": 0,
+      "paymentDate": "2025-08-30T21:42:56.684Z",
+      "transactionId": "pi_3S1wY0AQHXnHJC4s1Ofs71Op",
+      "userId": "cmew4p7oy0000vc60sk7a0l3j",
+      "createdAt": "2025-08-30T21:42:56.684Z",
+      "updatedAt": "2025-08-30T21:42:56.684Z",
+      "discountAmount": 0
+    }
+  ],
+  "resoursePayment": [],
+  "review": [
+    {
+      "id": "3780a163-3704-4789-adcf-cb59827a1f96",
+      "rating": 5,
+      "comment": "Really useful course! I never knew documentation could be this easy with Doxygen. The examples are practical, and I was able to apply them directly in my own projects. Definitely recommend it to anyone who wants to keep their code clean and organized.",
+      "userId": "cmepktnxr0002jn1jwr77qphm",
+      "courseId": "eee33866-7f0a-4a34-9c07-bc0d08a836ad",
+      "createdAt": "2025-08-24T19:37:46.654Z"
+    }
+  ],
+  "progress": [
+    {
+      "id": "81e6233a-edcb-4a0d-8c0e-eaa59891ef2d",
+      "userId": "cmepktnxr0002jn1jwr77qphm",
+      "videoId": "907c1cae-0471-4760-b473-97d8b4c1b746",
+      "enrollmentId": "32d3ce78-f3e5-496b-a8d4-3b6476707b87",
+      "progress": 100,
+      "isCompleted": true,
+      "lastWatched": "2025-09-03T06:25:26.429Z",
+      "completedAt": "2025-09-03T06:24:58.095Z",
+      "createdAt": "2025-09-03T06:24:58.097Z",
+      "updatedAt": "2025-09-03T06:25:26.430Z"
+    },
+    {
+      "id": "f3ba5b9b-6895-4623-ac20-569b136e3d5c",
+      "userId": "cmepktnxr0002jn1jwr77qphm",
+      "videoId": "8493a43a-aa04-4524-8848-c48cddf7bc24",
+      "enrollmentId": "873ebb82-efdd-4487-8ecf-587f9043d760",
+      "progress": 100,
+      "isCompleted": true,
+      "lastWatched": "2025-08-26T03:09:46.013Z",
+      "completedAt": "2025-08-26T03:09:32.548Z",
+      "createdAt": "2025-08-26T03:09:32.551Z",
+      "updatedAt": "2025-08-26T03:09:46.013Z"
+    },
+    {
+      "id": "dffe0966-eedf-4d54-b289-ea3e6f5dbf63",
+      "userId": "cmepktnxr0002jn1jwr77qphm",
+      "videoId": "25f3d923-4289-43a1-95d9-e02cb2b1a430",
+      "enrollmentId": "873ebb82-efdd-4487-8ecf-587f9043d760",
+      "progress": 100,
+      "isCompleted": true,
+      "lastWatched": "2025-08-25T02:56:56.314Z",
+      "completedAt": "2025-08-25T02:56:42.874Z",
+      "createdAt": "2025-08-25T02:56:42.877Z",
+      "updatedAt": "2025-08-25T02:56:56.314Z"
+    },
+    {
+      "id": "665f257b-9d2e-44c6-b359-e0584fefd049",
+      "userId": "cmew4p7oy0000vc60sk7a0l3j",
+      "videoId": "25f3d923-4289-43a1-95d9-e02cb2b1a430",
+      "enrollmentId": "18b70d3d-baab-47fb-8329-850ce7332760",
+      "progress": 100,
+      "isCompleted": true,
+      "lastWatched": "2025-08-30T21:13:17.300Z",
+      "completedAt": "2025-08-30T21:13:10.965Z",
+      "createdAt": "2025-08-30T21:13:10.989Z",
+      "updatedAt": "2025-08-30T21:13:17.303Z"
+    },
+    {
+      "id": "3e0577fd-f44a-4534-9bca-26228f20e7f8",
+      "userId": "cmepktnxr0002jn1jwr77qphm",
+      "videoId": "565e407a-2ac8-4aa5-8234-2b95a2831674",
+      "enrollmentId": "873ebb82-efdd-4487-8ecf-587f9043d760",
+      "progress": 100,
+      "isCompleted": true,
+      "lastWatched": "2025-08-24T16:16:06.246Z",
+      "completedAt": "2025-08-24T16:15:51.864Z",
+      "createdAt": "2025-08-24T16:15:51.865Z",
+      "updatedAt": "2025-08-24T16:16:06.247Z"
+    },
+    {
+      "id": "34611ed9-ad18-45ab-809c-7ea93fb53317",
+      "userId": "cmew4p7oy0000vc60sk7a0l3j",
+      "videoId": "5662ed5f-707e-46f3-b72e-62e742979c75",
+      "enrollmentId": "18b70d3d-baab-47fb-8329-850ce7332760",
+      "progress": 100,
+      "isCompleted": true,
+      "lastWatched": "2025-08-30T21:10:15.019Z",
+      "completedAt": "2025-08-30T19:06:21.994Z",
+      "createdAt": "2025-08-30T19:06:22.001Z",
+      "updatedAt": "2025-08-30T21:10:15.020Z"
+    },
+    {
+      "id": "5671baba-1f93-4fdf-a01d-21bfec010acc",
+      "userId": "cmepktnxr0002jn1jwr77qphm",
+      "videoId": "5662ed5f-707e-46f3-b72e-62e742979c75",
+      "enrollmentId": "873ebb82-efdd-4487-8ecf-587f9043d760",
+      "progress": 100,
+      "isCompleted": true,
+      "lastWatched": "2025-08-24T14:39:21.709Z",
+      "completedAt": "2025-08-24T11:08:21.136Z",
+      "createdAt": "2025-08-24T11:08:21.137Z",
+      "updatedAt": "2025-08-24T14:39:21.710Z"
+    },
+    {
+      "id": "9bd5556e-99ca-4ef7-902b-388aac925477",
+      "userId": "cmew4p7oy0000vc60sk7a0l3j",
+      "videoId": "8493a43a-aa04-4524-8848-c48cddf7bc24",
+      "enrollmentId": "18b70d3d-baab-47fb-8329-850ce7332760",
+      "progress": 100,
+      "isCompleted": true,
+      "lastWatched": "2025-08-30T21:22:15.957Z",
+      "completedAt": "2025-08-30T21:22:15.071Z",
+      "createdAt": "2025-08-30T21:22:15.080Z",
+      "updatedAt": "2025-08-30T21:22:15.964Z"
+    },
+    {
+      "id": "852bb4d7-e09f-412c-b19a-02e95216ba62",
+      "userId": "cmew4p7oy0000vc60sk7a0l3j",
+      "videoId": "c92cc802-225c-42e2-bcc7-4e267603f985",
+      "enrollmentId": "18b70d3d-baab-47fb-8329-850ce7332760",
+      "progress": 100,
+      "isCompleted": true,
+      "lastWatched": "2025-08-30T21:27:31.809Z",
+      "completedAt": "2025-08-30T21:27:14.955Z",
+      "createdAt": "2025-08-30T21:27:14.959Z",
+      "updatedAt": "2025-08-30T21:27:31.811Z"
+    },
+    {
+      "id": "ef234f05-5ffd-4c9b-a779-122d8a23341d",
+      "userId": "cmew4p7oy0000vc60sk7a0l3j",
+      "videoId": "174482ee-b951-4c01-a952-3e3c81e09d40",
+      "enrollmentId": "18b70d3d-baab-47fb-8329-850ce7332760",
+      "progress": 100,
+      "isCompleted": true,
+      "lastWatched": "2025-08-30T21:29:07.849Z",
+      "completedAt": "2025-08-30T21:29:07.849Z",
+      "createdAt": "2025-08-30T21:29:07.851Z",
+      "updatedAt": "2025-08-30T21:29:07.851Z"
+    },
+    {
+      "id": "c085ff9d-be58-4cda-91b7-fb6b54cf0e55",
+      "userId": "cmew4p7oy0000vc60sk7a0l3j",
+      "videoId": "565e407a-2ac8-4aa5-8234-2b95a2831674",
+      "enrollmentId": "18b70d3d-baab-47fb-8329-850ce7332760",
+      "progress": 100,
+      "isCompleted": true,
+      "lastWatched": "2025-08-30T21:12:36.966Z",
+      "completedAt": "2025-08-30T21:12:32.808Z",
+      "createdAt": "2025-08-30T21:12:32.816Z",
+      "updatedAt": "2025-08-30T21:12:36.968Z"
+    },
+    {
+      "id": "a6e90f92-7558-4f02-aac0-fba7d3b94fde",
+      "userId": "cmew4p7oy0000vc60sk7a0l3j",
+      "videoId": "10ca97e0-e447-48b6-bd14-e921caeb30a1",
+      "enrollmentId": "18b70d3d-baab-47fb-8329-850ce7332760",
+      "progress": 100,
+      "isCompleted": true,
+      "lastWatched": "2025-08-30T21:29:47.212Z",
+      "completedAt": "2025-08-30T21:29:26.282Z",
+      "createdAt": "2025-08-30T21:29:26.284Z",
+      "updatedAt": "2025-08-30T21:29:47.214Z"
+    },
+    {
+      "id": "e5e3a1d0-59e2-4ad7-b9df-d192d5d4aac4",
+      "userId": "cmepktnxr0002jn1jwr77qphm",
+      "videoId": "2672678a-4f79-49cf-a3c4-c7d294e660c5",
+      "enrollmentId": "32d3ce78-f3e5-496b-a8d4-3b6476707b87",
+      "progress": 100,
+      "isCompleted": true,
+      "lastWatched": "2025-09-02T18:32:47.605Z",
+      "completedAt": "2025-09-02T18:32:11.422Z",
+      "createdAt": "2025-09-02T18:32:11.423Z",
+      "updatedAt": "2025-09-02T18:32:47.606Z"
+    }
+  ],
+  "contact": [
+    {
+      "id": "e326f5ea-69c0-4894-87a3-8d966a4bdaea",
+      "name": "Haris Kovacevic",
+      "email": "hariskovacevi@gmail.com",
+      "description": "Test email"
+    },
+    {
+      "id": "b5b2f0d1-0239-4b2d-9015-c5a9bb8878ff",
+      "name": "Zvonimir",
+      "email": "zvonimir.maric.zg@gmail.com",
+      "description": "Ovo je testni mail"
+    }
+  ],
+  "file": [],
+  "myResume": [
+    {
+      "id": "6ef909e4-20c4-44cf-92ee-bdbcf1b96286",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756034362417_file",
+      "createdAt": "2025-08-24T11:19:22.546Z",
+      "updatedAt": "2025-08-24T11:19:22.546Z"
+    },
+    {
+      "id": "36e805b3-7400-4908-b4b9-f31b335568b1",
+      "url": "https://hariskovacevi.fra1.digitaloceanspaces.com/1756092839376_file",
+      "createdAt": "2025-08-25T03:33:59.532Z",
+      "updatedAt": "2025-08-25T03:33:59.532Z"
+    }
+  ]
+}
